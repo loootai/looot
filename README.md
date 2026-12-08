@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="https://x.com/getlooot"><img alt="Follow on X" src="https://img.shields.io/badge/Follow%20on%20X-1E1E1E?logo=x&logoColor=white&style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/company/looot/"><img alt="Follow us on LinkedIn" src="https://img.shields.io/badge/Follow%20us%20on%20LinkedIn-0A66C2?style=for-the-badge"></a>
 </p>
 
 # Give your agent a wallet and 4,500 APIs to spend it on.
