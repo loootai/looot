@@ -21,7 +21,7 @@
 
 **The router for the data your agent buys.**
 
-Write a data API connector in plain JSON, run it with your provider key, and submit it in one pull request. This repository includes the open connector format, a zero-dependency runner, and offline tests.
+looot has an **MIT-licensed connector framework and execution engine for AI agents**. Fork this repo to run the included connectors locally with your own provider keys, or add a new data API in one pull request. Connectors are plain JSON and the runner has no external dependencies.
 
 ## Quickstart
 
