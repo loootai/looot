@@ -17,11 +17,15 @@
   <a href="https://www.linkedin.com/company/looot/"><img alt="Follow us on LinkedIn" src="https://img.shields.io/badge/Follow%20us%20on%20LinkedIn-0A66C2?style=for-the-badge"></a>
 </p>
 
-# Give your agent a wallet and 4,500 APIs to spend it on.
+# looot
 
-**The router for the data your agent buys.**
+**Give your agent a wallet with 4,500+ APIs to spend it on. Start with $2 free.**
 
-looot has an **MIT-licensed connector framework and execution engine for AI agents**. Fork this repo to run the included connectors locally with your own provider keys, or add a new data API in one pull request. Connectors are plain JSON and the runner has no external dependencies.
+[Get your $2 in welcome credit](https://looot.ai) when you sign in and choose a workspace. The credit is available once per person.
+
+## Run connectors locally
+
+Fork this repo to run the included connectors with your own provider keys or add a new data API in one pull request. Connectors are plain JSON and the runner has no external dependencies.
 
 ## Quickstart
 
