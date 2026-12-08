@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "jina/read",
+  "docsUrl": "https://jina.ai/reader",
+  "request": {
+    "protocol": "https_json",
+    "host": "r.jina.ai",
+    "method": "POST",
+    "path": "/"
+  },
+  "timeoutMs": 30000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "url"
+    ],
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "data"
+    ],
+    "properties": {
+      "code": {
+        "type": "integer"
+      },
+      "status": {
+        "type": "integer"
+      },
+      "data": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

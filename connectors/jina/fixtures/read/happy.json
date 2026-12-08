@@ -1,0 +1,18 @@
+{
+  "input": {
+    "url": "https://example.com"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "code": 200,
+      "status": 20000,
+      "data": {
+        "title": "Example Domain",
+        "url": "https://example.com/",
+        "description": "",
+        "content": "This domain is for use in illustrative examples in documents."
+      }
+    }
+  }
+}

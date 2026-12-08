@@ -1,0 +1,47 @@
+{
+  "input": {
+    "url": "https://example.com",
+    "limit": 2
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "id": "job-synthetic-1",
+      "url": "https://api.firecrawl.dev/v1/crawl/job-synthetic-1"
+    }
+  },
+  "polls": [
+    {
+      "status": 200,
+      "body": {
+        "status": "scraping",
+        "total": 2,
+        "completed": 1,
+        "data": []
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "status": "completed",
+        "total": 2,
+        "completed": 2,
+        "data": [
+          {
+            "markdown": "# Example Domain",
+            "metadata": {
+              "sourceURL": "https://example.com"
+            }
+          },
+          {
+            "markdown": "# Example Page",
+            "metadata": {
+              "sourceURL": "https://example.com/page"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

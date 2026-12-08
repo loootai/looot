@@ -1,0 +1,22 @@
+{
+  "input": {
+    "url": "https://example.com",
+    "formats": [
+      "markdown"
+    ]
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "data": {
+        "markdown": "# Example Domain\n\nThis domain is for use in examples.",
+        "metadata": {
+          "title": "Example Domain",
+          "sourceURL": "https://example.com",
+          "statusCode": 200
+        }
+      }
+    }
+  }
+}

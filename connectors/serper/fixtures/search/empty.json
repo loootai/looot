@@ -1,0 +1,14 @@
+{
+  "input": {
+    "q": "zzzz no match zzzz"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "searchParameters": {
+        "q": "zzzz no match zzzz"
+      },
+      "organic": []
+    }
+  }
+}

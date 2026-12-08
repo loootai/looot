@@ -1,0 +1,12 @@
+{
+  "input": {
+    "url": "https://example.invalid"
+  },
+  "response": {
+    "status": 500,
+    "body": {
+      "success": false,
+      "error": "Failed to scrape URL"
+    }
+  }
+}

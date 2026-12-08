@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/provider.schema.json",
+  "id": "exa",
+  "homepageUrl": "https://exa.ai",
+  "docsUrl": "https://docs.exa.ai",
+  "auth": {
+    "placement": "header",
+    "name": "x-api-key"
+  },
+  "credentialEnv": "EXA_API_KEY"
+}

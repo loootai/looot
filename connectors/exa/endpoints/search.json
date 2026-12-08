@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "exa/search",
+  "docsUrl": "https://docs.exa.ai/reference/search",
+  "request": {
+    "protocol": "https_json",
+    "host": "api.exa.ai",
+    "method": "POST",
+    "path": "/search"
+  },
+  "timeoutMs": 20000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "query"
+    ],
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1
+      },
+      "type": {
+        "type": "string",
+        "enum": [
+          "auto",
+          "neural",
+          "keyword",
+          "fast"
+        ]
+      },
+      "numResults": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100
+      },
+      "includeDomains": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "excludeDomains": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "startPublishedDate": {
+        "type": "string",
+        "description": "ISO 8601 date"
+      },
+      "endPublishedDate": {
+        "type": "string",
+        "description": "ISO 8601 date"
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "results"
+    ],
+    "properties": {
+      "requestId": {
+        "type": "string"
+      },
+      "results": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "title": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "publishedDate": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "author": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "text": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "url"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/provider.schema.json",
+  "id": "firecrawl",
+  "homepageUrl": "https://firecrawl.dev",
+  "docsUrl": "https://docs.firecrawl.dev",
+  "auth": {
+    "placement": "header",
+    "name": "Authorization",
+    "prefix": "Bearer "
+  },
+  "credentialEnv": "FIRECRAWL_API_KEY"
+}

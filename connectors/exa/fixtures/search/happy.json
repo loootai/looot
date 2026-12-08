@@ -1,0 +1,28 @@
+{
+  "input": {
+    "query": "open source agent tool gateways",
+    "numResults": 2
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "requestId": "req_synthetic_1",
+      "results": [
+        {
+          "id": "https://example.com/a",
+          "url": "https://example.com/a",
+          "title": "Example article A",
+          "publishedDate": "2026-01-01T00:00:00.000Z",
+          "author": null
+        },
+        {
+          "id": "https://example.org/b",
+          "url": "https://example.org/b",
+          "title": "Example article B",
+          "publishedDate": null,
+          "author": "Example Author"
+        }
+      ]
+    }
+  }
+}

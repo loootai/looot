@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "looot provider",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "homepageUrl",
+    "docsUrl",
+    "auth"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "homepageUrl": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "docsUrl": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "auth": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "placement"
+      ],
+      "properties": {
+        "placement": {
+          "enum": [
+            "header",
+            "query",
+            "none"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "prefix": {
+          "type": "string"
+        }
+      }
+    },
+    "credentialEnv": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "defaultHeaders": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

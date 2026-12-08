@@ -1,0 +1,12 @@
+{
+  "input": {
+    "id": "missing"
+  },
+  "response": {
+    "status": 404,
+    "body": {
+      "success": false,
+      "error": "Job not found"
+    }
+  }
+}

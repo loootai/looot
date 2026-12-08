@@ -1,0 +1,13 @@
+{
+  "input": {
+    "urls": [
+      "not a url"
+    ]
+  },
+  "response": {
+    "status": 400,
+    "body": {
+      "error": "Invalid URL"
+    }
+  }
+}

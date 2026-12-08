@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/provider.schema.json",
+  "id": "serper",
+  "homepageUrl": "https://serper.dev",
+  "docsUrl": "https://serper.dev/playground",
+  "auth": {
+    "placement": "header",
+    "name": "X-API-KEY"
+  },
+  "credentialEnv": "SERPER_API_KEY"
+}

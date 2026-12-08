@@ -1,0 +1,17 @@
+{
+  "input": {
+    "email": "ada@example.com"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": {
+        "status": "valid",
+        "result": "deliverable",
+        "score": 98,
+        "email": "ada@example.com"
+      },
+      "meta": {}
+    }
+  }
+}

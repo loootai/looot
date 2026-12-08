@@ -1,0 +1,21 @@
+{
+  "input": {
+    "id": "job-synthetic-1"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "status": "completed",
+      "total": 1,
+      "completed": 1,
+      "data": [
+        {
+          "markdown": "# Example Domain",
+          "metadata": {
+            "sourceURL": "https://example.com"
+          }
+        }
+      ]
+    }
+  }
+}

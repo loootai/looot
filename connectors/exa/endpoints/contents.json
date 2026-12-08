@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "exa/contents",
+  "docsUrl": "https://docs.exa.ai/reference/get-contents",
+  "request": {
+    "protocol": "https_json",
+    "host": "api.exa.ai",
+    "method": "POST",
+    "path": "/contents"
+  },
+  "timeoutMs": 30000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "urls"
+    ],
+    "properties": {
+      "urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1,
+        "maxItems": 100
+      },
+      "text": {
+        "type": "boolean"
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "results"
+    ],
+    "properties": {
+      "requestId": {
+        "type": "string"
+      },
+      "results": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "title": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "publishedDate": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "author": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "text": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "url"
+          ]
+        }
+      }
+    }
+  }
+}

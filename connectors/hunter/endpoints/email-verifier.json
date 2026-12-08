@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "hunter/email-verifier",
+  "docsUrl": "https://hunter.io/api-documentation/v2#email-verifier",
+  "request": {
+    "protocol": "https_json",
+    "host": "api.hunter.io",
+    "method": "GET",
+    "path": "/v2/email-verifier",
+    "binding": {
+      "query": {
+        "email": {
+          "from": "/email"
+        }
+      },
+      "body": {
+        "mode": "none"
+      }
+    }
+  },
+  "timeoutMs": 30000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "email"
+    ],
+    "properties": {
+      "email": {
+        "type": "string",
+        "minLength": 3
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "data"
+    ],
+    "properties": {
+      "data": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          },
+          "score": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "email": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

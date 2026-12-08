@@ -1,0 +1,21 @@
+{
+  "input": {
+    "query": "example query",
+    "max_results": 1
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "query": "example query",
+      "answer": null,
+      "results": [
+        {
+          "title": "Example Domain",
+          "url": "https://example.com/",
+          "content": "This domain is for use in examples.",
+          "score": 0.9
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "hunter/email-finder",
+  "docsUrl": "https://hunter.io/api-documentation/v2#email-finder",
+  "request": {
+    "protocol": "https_json",
+    "host": "api.hunter.io",
+    "method": "GET",
+    "path": "/v2/email-finder",
+    "binding": {
+      "query": {
+        "domain": {
+          "from": "/domain"
+        },
+        "company": {
+          "from": "/company"
+        },
+        "first_name": {
+          "from": "/first_name"
+        },
+        "last_name": {
+          "from": "/last_name"
+        },
+        "full_name": {
+          "from": "/full_name"
+        }
+      },
+      "body": {
+        "mode": "none"
+      }
+    }
+  },
+  "timeoutMs": 20000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "domain": {
+        "type": "string"
+      },
+      "company": {
+        "type": "string"
+      },
+      "first_name": {
+        "type": "string"
+      },
+      "last_name": {
+        "type": "string"
+      },
+      "full_name": {
+        "type": "string"
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "data"
+    ],
+    "properties": {
+      "data": {
+        "type": "object",
+        "properties": {
+          "first_name": {
+            "type": "string"
+          },
+          "last_name": {
+            "type": "string"
+          },
+          "email": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "score": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "domain": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

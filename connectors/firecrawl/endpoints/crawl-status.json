@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "firecrawl/crawl-status",
+  "docsUrl": "https://docs.firecrawl.dev/api-reference/endpoint/crawl-get",
+  "request": {
+    "protocol": "https_json",
+    "host": "api.firecrawl.dev",
+    "method": "GET",
+    "path": "/v1/crawl/{id}",
+    "binding": {
+      "path": {
+        "id": {
+          "from": "/id"
+        }
+      },
+      "body": {
+        "mode": "none"
+      }
+    }
+  },
+  "timeoutMs": 30000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "status"
+    ],
+    "properties": {
+      "status": {
+        "type": "string"
+      },
+      "total": {
+        "type": "integer"
+      },
+      "completed": {
+        "type": "integer"
+      },
+      "data": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "next": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  }
+}

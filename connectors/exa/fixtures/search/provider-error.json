@@ -1,0 +1,11 @@
+{
+  "input": {
+    "query": "x"
+  },
+  "response": {
+    "status": 401,
+    "body": {
+      "error": "Invalid API key"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "input": {
+    "query": "zzzz no match zzzz"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "requestId": "req_synthetic_2",
+      "results": []
+    }
+  }
+}

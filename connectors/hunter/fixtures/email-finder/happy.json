@@ -1,0 +1,20 @@
+{
+  "input": {
+    "domain": "example.com",
+    "first_name": "Ada",
+    "last_name": "Example"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": {
+        "first_name": "Ada",
+        "last_name": "Example",
+        "email": "ada@example.com",
+        "score": 91,
+        "domain": "example.com"
+      },
+      "meta": {}
+    }
+  }
+}

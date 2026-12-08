@@ -1,0 +1,17 @@
+{
+  "input": {
+    "email": "not-an-email"
+  },
+  "response": {
+    "status": 400,
+    "body": {
+      "errors": [
+        {
+          "id": "invalid_email",
+          "code": 400,
+          "details": "The email is invalid"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "input": {
+    "urls": [
+      "https://example.com/a"
+    ],
+    "text": true
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "requestId": "req_synthetic_3",
+      "results": [
+        {
+          "id": "https://example.com/a",
+          "url": "https://example.com/a",
+          "title": "Example article A",
+          "text": "Example body text."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/provider.schema.json",
+  "id": "hunter",
+  "homepageUrl": "https://hunter.io",
+  "docsUrl": "https://hunter.io/api-documentation/v2",
+  "auth": {
+    "placement": "query",
+    "name": "api_key"
+  },
+  "credentialEnv": "HUNTER_API_KEY"
+}

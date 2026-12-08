@@ -1,0 +1,17 @@
+{
+  "input": {
+    "first_name": "Ada"
+  },
+  "response": {
+    "status": 400,
+    "body": {
+      "errors": [
+        {
+          "id": "wrong_params",
+          "code": 400,
+          "details": "You are missing the domain or company parameter"
+        }
+      ]
+    }
+  }
+}

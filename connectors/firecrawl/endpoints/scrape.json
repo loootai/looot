@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "firecrawl/scrape",
+  "docsUrl": "https://docs.firecrawl.dev/api-reference/endpoint/scrape",
+  "request": {
+    "protocol": "https_json",
+    "host": "api.firecrawl.dev",
+    "method": "POST",
+    "path": "/v1/scrape"
+  },
+  "timeoutMs": 60000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "url"
+    ],
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "formats": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "markdown",
+            "html",
+            "rawHtml",
+            "links",
+            "screenshot"
+          ]
+        }
+      },
+      "onlyMainContent": {
+        "type": "boolean"
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "success"
+    ],
+    "properties": {
+      "success": {
+        "type": "boolean"
+      },
+      "data": {
+        "type": "object",
+        "properties": {
+          "markdown": {
+            "type": "string"
+          },
+          "html": {
+            "type": "string"
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "metadata": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "input": {
+    "q": "x"
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "message": "Unauthorized.",
+      "statusCode": 403
+    }
+  }
+}

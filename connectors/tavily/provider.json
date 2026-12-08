@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/provider.schema.json",
+  "id": "tavily",
+  "homepageUrl": "https://tavily.com",
+  "docsUrl": "https://docs.tavily.com",
+  "auth": {
+    "placement": "header",
+    "name": "Authorization",
+    "prefix": "Bearer "
+  },
+  "credentialEnv": "TAVILY_API_KEY"
+}

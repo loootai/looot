@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "firecrawl/crawl",
+  "docsUrl": "https://docs.firecrawl.dev/api-reference/endpoint/crawl-post",
+  "request": {
+    "protocol": "https_json",
+    "host": "api.firecrawl.dev",
+    "method": "POST",
+    "path": "/v1/crawl"
+  },
+  "timeoutMs": 30000,
+  "async": {
+    "kind": "poll",
+    "resultEndpoint": "firecrawl/crawl-status",
+    "idPath": "/id",
+    "idField": "id",
+    "statusPath": "/status",
+    "doneWhen": [
+      "completed",
+      "failed",
+      "cancelled"
+    ],
+    "intervalMs": 3000,
+    "timeoutMs": 600000
+  },
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "url"
+    ],
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10000
+      },
+      "maxDepth": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "success"
+    ],
+    "properties": {
+      "success": {
+        "type": "boolean"
+      },
+      "id": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string"
+      }
+    }
+  }
+}

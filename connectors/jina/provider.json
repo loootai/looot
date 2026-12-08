@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/provider.schema.json",
+  "id": "jina",
+  "homepageUrl": "https://jina.ai",
+  "docsUrl": "https://jina.ai/reader",
+  "auth": {
+    "placement": "header",
+    "name": "Authorization",
+    "prefix": "Bearer "
+  },
+  "credentialEnv": "JINA_API_KEY",
+  "defaultHeaders": {
+    "Accept": "application/json"
+  }
+}

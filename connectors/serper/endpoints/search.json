@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/endpoint.schema.json",
+  "id": "serper/search",
+  "docsUrl": "https://serper.dev/playground",
+  "request": {
+    "protocol": "https_json",
+    "host": "google.serper.dev",
+    "method": "POST",
+    "path": "/search"
+  },
+  "timeoutMs": 15000,
+  "input": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "q"
+    ],
+    "properties": {
+      "q": {
+        "type": "string",
+        "minLength": 1
+      },
+      "gl": {
+        "type": "string",
+        "description": "Country code, for example us"
+      },
+      "hl": {
+        "type": "string",
+        "description": "Language code, for example en"
+      },
+      "num": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100
+      },
+      "page": {
+        "type": "integer",
+        "minimum": 1
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required": [
+      "organic"
+    ],
+    "properties": {
+      "searchParameters": {
+        "type": "object"
+      },
+      "organic": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "link"
+          ],
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "link": {
+              "type": "string"
+            },
+            "snippet": {
+              "type": "string"
+            },
+            "position": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  }
+}
